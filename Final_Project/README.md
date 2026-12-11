@@ -16,12 +16,14 @@ King Fahd University of Petroleum and Minerals (KFUPM)
 
 This project proposes a reliability-guided hybrid NSGA-II algorithm for multi-objective traffic sensor selection considering coverage loss, privacy exposure, infrastructure cost, and correlated sensor failures.
 
+
 ## Google Colab Notebooks
 
 | Experiment | Notebook |
 |---|---|
-| Main optimization and algorithm benchmarking | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/golam-sakaline/heuristic_search_methods/blob/main/Final_Project/01_Main_Optimization.ipynb) |
-| Hypervolume convergence analysis | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/golam-sakaline/heuristic_search_methods/blob/main/Final_Project/02_HV_Convergence.ipynb) |
+| Main optimization and algorithm benchmarking | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/golam-sakaline/heuristic_search_methods/blob/main/Final_Project/Main_Project.ipynb) |
+| Hypervolume convergence analysis | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/golam-sakaline/heuristic_search_methods/blob/main/Final_Project/Measured_HV_Convergence_Standalone_Colab.ipynb) |
+
 
 ## Algorithms
 
