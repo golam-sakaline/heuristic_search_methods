@@ -1,6 +1,6 @@
 
 
-# ISE 571 — Final Research Project
+# ISE 571 — Final Term Project
 
 ## Reliability-Guided Hybrid Multi-Objective Optimization for Privacy-Constrained Traffic Sensor Selection Under Correlated Failures
 
